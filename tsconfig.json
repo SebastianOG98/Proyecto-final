@@ -1,0 +1,31 @@
+{
+  "include": ["src/**/*"],
+  "compilerOptions": {
+    /* Base options */
+    "esModuleInterop": true,
+    "skipDefaultLibCheck": true,
+    "target": "es2025",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true,
+
+  
+    /* Strictness */
+    "strict": true,
+    "noUncheckedIndexedAccess":true,
+    "noImplicitOverride": true,
+
+    /* Transpile */
+    "module": "nodenext",
+    "rootDir": "./src",
+    "outDir": "./build",
+    "sourceMap": true,
+    "lib":["ES2025"],
+    "types": ["node"],
+
+    /* Path Mapping */
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  }
+}
